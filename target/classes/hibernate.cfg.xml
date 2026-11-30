@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-configuration PUBLIC
+        "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+        "http://www.hibernate.org/dtd/hibernate-configuration-3.0.dtd">
+<hibernate-configuration>
+    <session-factory>
+        <!-- JDBC Database connection settings -->
+        <property name="hibernate.connection.driver_class">com.mysql.cj.jdbc.Driver</property>
+        <property name="hibernate.connection.url">jdbc:mysql://localhost:3306/online_shopping_db?createDatabaseIfNotExist=true&amp;useSSL=false&amp;serverTimezone=UTC</property>
+        <property name="hibernate.connection.username">root</property>
+        <property name="hibernate.connection.password">Chaitra@9542</property>
+
+        <!-- Automatic schema generation/update -->
+        <property name="hibernate.hbm2ddl.auto">update</property>
+
+        <!-- Show SQL in console for debugging -->
+        <property name="hibernate.show_sql">true</property>
+        <property name="hibernate.format_sql">true</property>
+
+        <!-- Register entity classes -->
+        <mapping class="com.onlineshopping.entity.Customer"/>
+        <mapping class="com.onlineshopping.entity.CustomerProfile"/>
+        <mapping class="com.onlineshopping.entity.CustomerAddress"/>
+        <mapping class="com.onlineshopping.entity.Product"/>
+        <mapping class="com.onlineshopping.entity.Orders"/>
+        <mapping class="com.onlineshopping.entity.Payment"/>
+    </session-factory>
+</hibernate-configuration>

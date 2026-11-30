@@ -1,0 +1,5 @@
+classpath:C:\Users\Chaitra\.m2\repository\org\hibernate\orm\hibernate-core\7.4.17.Final\hibernate-core-7.4.17.Final.jar	15354059:1796036027691
+classpath:C:\Users\Chaitra\.m2\repository\jakarta\persistence\jakarta.persistence-api\3.2.0\jakarta.persistence-api-3.2.0.jar	195939:1796036028603
+classpath:C:\Users\Chaitra\.m2\repository\jakarta\transaction\jakarta.transaction-api\2.0.1\jakarta.transaction-api-2.0.1.jar	28607:1795254566956
+classpath:C:\Users\Chaitra\.m2\repository\com\mysql\mysql-connector-j\26.10.0\mysql-connector-j-26.10.0.jar	2618793:1796036031096
+classpath:C:\Users\Chaitra\.m2\repository\com\google\protobuf\protobuf-java\4.36.1\protobuf-java-4.36.1.jar	1795060:1796036030618
