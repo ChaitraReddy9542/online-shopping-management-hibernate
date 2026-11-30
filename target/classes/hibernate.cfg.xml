@@ -8,7 +8,7 @@
         <property name="hibernate.connection.driver_class">com.mysql.cj.jdbc.Driver</property>
         <property name="hibernate.connection.url">jdbc:mysql://localhost:3306/online_shopping_db?createDatabaseIfNotExist=true&amp;useSSL=false&amp;serverTimezone=UTC</property>
         <property name="hibernate.connection.username">root</property>
-        <property name="hibernate.connection.password">Chaitra@9542</property>
+        <property name="hibernate.connection.password">YOUR MYSQL PASSWORD</property>
 
         <!-- Automatic schema generation/update -->
         <property name="hibernate.hbm2ddl.auto">update</property>
